@@ -1,0 +1,22 @@
+# Kopiera till config.toml och justera.
+
+# Datakälla: "atg" (samma V75-pool som Unibet), "json" (egen fil/URL) eller "mock"
+source = "atg"
+# json_location = "https://min-server/unibet-v75.json"
+
+product = "V75"            # fungerar även med V86, V64, GS75 ...
+database = "v75odds.db"
+report_dir = "rapporter"
+
+[thresholds]
+odds_pct = 25.0        # larma när vinnaroddset ändrats minst 25 % sedan första mätningen
+fast_odds_pct = 15.0   # ... eller minst 15 % mellan två mätningar
+streck_pp = 4.0        # larma när V75-strecket ändrats minst 4 procentenheter
+streck_rel_pct = 50.0  # ... eller minst 50 % relativt (för hästar med minst min_streck %)
+min_streck = 3.0
+max_odds = 40.0        # bry dig inte om rörelser bland hästar över 40 gånger pengarna
+
+[notify]
+discord_webhook = ""   # https://discord.com/api/webhooks/...
+telegram_token = ""
+telegram_chat_id = ""

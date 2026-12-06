@@ -1,0 +1,4 @@
+config.toml
+*.db
+rapporter/
+__pycache__/
