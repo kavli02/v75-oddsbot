@@ -44,6 +44,7 @@ def render(snaps: list[GameSnapshot], th: Thresholds) -> str:
     swings = find_swings(first, prev, last, th)
     hot = {(s.leg, s.number) for s in swings}
     ratio = value_table(last)
+    has_fixed = any(s.fixed_odds or s.fixed_open for r in last.races for s in r.starters)
     e = html.escape
 
     out = [f"<!DOCTYPE html><html lang='sv'><head><meta charset='utf-8'>"
@@ -63,6 +64,7 @@ def render(snaps: list[GameSnapshot], th: Thresholds) -> str:
         out.append(f"<h2>V75-{race.leg} {e(race.name)}</h2><table><tr>"
                    "<th>#</th><th class='l'>Häst</th><th class='l'>Kusk</th>"
                    "<th>Odds start</th><th>Odds nu</th><th>Δ odds</th><th>Trend</th>"
+                   + ("<th>Unibet öppn.</th><th>Unibet nu</th><th>Δ Unibet</th>" if has_fixed else "") +
                    "<th>Streck start</th><th>Streck nu</th><th>Δ p.e.</th>"
                    "<th title='V75-streck delat med vinnarchans enligt vinnaroddsen'>Streck/chans</th></tr>")
         for s in race.starters:
@@ -85,11 +87,20 @@ def render(snaps: list[GameSnapshot], th: Thresholds) -> str:
             elif r is not None and r > 1.6:
                 tag = "<span class='tag'>överstreckad</span>"
             fmt = lambda v, p=2: f"{v:.{p}f}" if v is not None else "–"
+            fixed_cells = ""
+            if has_fixed:
+                d_fix = ""
+                if not s.scratched and s.fixed_open and s.fixed_odds:
+                    ch = pct(s.fixed_open, s.fixed_odds)
+                    d_fix = (f"<span class='{'dn' if ch < 0 else 'up'}'>{ch:+.0f} %</span>"
+                             if abs(ch) >= 1 else "0 %")
+                fixed_cells = (f"<td>{fmt(s.fixed_open)}</td>"
+                               f"<td>{fmt(None if s.scratched else s.fixed_odds)}</td><td>{d_fix}</td>")
             out.append(
                 f"<tr class='{cls}'><td>{s.number}</td><td class='l'>{e(s.horse)}{tag}</td>"
                 f"<td class='l'>{e(s.driver)}</td><td>{fmt(f.win_odds)}</td>"
                 f"<td>{fmt(None if s.scratched else s.win_odds)}</td><td>{d_odds}</td>"
-                f"<td>{_spark(odds_hist)}</td><td>{fmt(f.streck, 1)}</td>"
+                f"<td>{_spark(odds_hist)}</td>{fixed_cells}<td>{fmt(f.streck, 1)}</td>"
                 f"<td>{fmt(None if s.scratched else s.streck, 1)}</td><td>{d_str}</td>"
                 f"<td>{fmt(r)}</td></tr>")
         out.append("</table>")

@@ -13,6 +13,8 @@ class Starter:
     scratched: bool = False
     win_odds: float | None = None   # vinnarodds, t.ex. 4.35
     streck: float | None = None     # V75-streck i procent, t.ex. 23.4
+    fixed_odds: float | None = None # Unibets fasta vinnarodds just nu
+    fixed_open: float | None = None # Unibets öppningsodds
 
 
 @dataclass
@@ -20,6 +22,9 @@ class Race:
     leg: int                 # avdelning 1-7
     name: str = ""
     start_time: datetime | None = None
+    track: str = ""                  # bana, t.ex. "Åby"
+    number: int = 0                  # loppnummer på banan
+    scheduled: datetime | None = None
     starters: list[Starter] = field(default_factory=list)
 
 

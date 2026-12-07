@@ -9,7 +9,7 @@ import tomllib
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .analysis import Swing, Thresholds, find_swings
+from .analysis import Swing, Thresholds, find_swings, group_lines
 from .notify import Notifier
 from .report import render
 from .sources import MockSource, OddsSource, make_source
@@ -49,14 +49,14 @@ def poll_interval(seconds_to_start: float) -> int:
 
 
 def should_alert(store: Storage, game_id: str, s: Swing, th: Thresholds) -> bool:
-    if s.kind == "odds_fast":
+    if s.kind in ("odds_fast", "fixed_fast"):
         return True                      # varje snabb rörelse är en ny händelse
     last = store.last_alert(game_id, s.leg, s.number, s.kind)
     if last is None:
         return True
     if s.kind == "scratched":
         return False
-    step = th.odds_pct if s.kind == "odds_total" else th.streck_pp
+    step = th.step(s.kind)
     # larma igen bara om rörelsen fortsatt vidare i samma riktning
     return s.change * last > 0 and abs(s.change) >= abs(last) + step / 2
 
@@ -66,13 +66,13 @@ def process(source: OddsSource, store: Storage, notifier: Notifier, th: Threshol
     snap = source.fetch(game_id)
     store.save(snap)
     snaps = store.snapshots(game_id)
-    if len(snaps) < 2:
-        log.info("Första snapshot för %s sparad – väntar på nästa för jämförelse.", game_id)
-        return snap, []
-    swings = find_swings(snaps[0], snaps[-2], snaps[-1], th)
+    # Första gången finns inget att jämföra ATG-datan med, men Unibets rörelse
+    # sedan öppning och skillnaden mot poolen syns direkt.
+    swings = find_swings(snaps[0], snaps[-2] if len(snaps) > 1 else None, snaps[-1], th)
     new = [s for s in swings if should_alert(store, game_id, s, th)]
     if new:
-        notifier.send(f"🐎 {game_id}: {len(new)} stora svängningar", [s.describe() for s in new])
+        lines = group_lines(new)
+        notifier.send(f"🐎 {game_id}: stora svängningar på {len(lines)} " + ("häst" if len(lines) == 1 else "hästar"), lines)
         for s in new:
             store.mark_alert(game_id, s.leg, s.number, s.kind, s.change)
     else:

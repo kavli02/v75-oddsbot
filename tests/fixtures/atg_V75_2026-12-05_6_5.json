@@ -1,0 +1,1887 @@
+{
+ "id": "V75_2026-12-05_6_5",
+ "races": [
+  {
+   "number": 5,
+   "name": "Youanas Stolopp - STL Diamantstoet (Försök 6 i Meeting 7 - Final Solvalla 26/12)",
+   "startTime": "2026-12-05T15:00:52",
+   "scheduledStartTime": "2026-12-05T15:00:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "M.T.Tomorrows Hope"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2242
+      },
+      "V75": {
+       "betDistribution": 514
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Lucky Silver"
+     },
+     "driver": {
+      "firstName": "Magnus A",
+      "lastName": "Djuse"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 318
+      },
+      "V75": {
+       "betDistribution": 2820
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Kind of Magic F.R."
+     },
+     "driver": {
+      "firstName": "Dante",
+      "lastName": "Kolgjini"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1330
+      },
+      "V75": {
+       "betDistribution": 595
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "Tangerina"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 996
+      },
+      "V75": {
+       "betDistribution": 391
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Nikki Lane"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 482
+      },
+      "V75": {
+       "betDistribution": 1819
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": false,
+     "horse": {
+      "name": "Graces Bird"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 544
+      },
+      "V75": {
+       "betDistribution": 2052
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "Stella Ammik"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1680
+      },
+      "V75": {
+       "betDistribution": 324
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Global Gaiety"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 8623
+      },
+      "V75": {
+       "betDistribution": 52
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Lainy K.W."
+     },
+     "driver": {
+      "firstName": "André",
+      "lastName": "Eklundh"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2760
+      },
+      "V75": {
+       "betDistribution": 325
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": true,
+     "horse": {
+      "name": "Selmina Venit"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 3
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Dats Bella"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 749
+      },
+      "V75": {
+       "betDistribution": 1058
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": false,
+     "horse": {
+      "name": "Jane Hall"
+     },
+     "driver": {
+      "firstName": "Nicklas",
+      "lastName": "Korfitsen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 8365
+      },
+      "V75": {
+       "betDistribution": 47
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Hallands Djursjukhus B-tränarserie - Omgång 10 (sista omgången)",
+   "startTime": "2026-12-05T15:26:16",
+   "scheduledStartTime": "2026-12-05T15:22:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Mr Gaagaa"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 595
+      },
+      "V75": {
+       "betDistribution": 772
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Shenanigans"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2365
+      },
+      "V75": {
+       "betDistribution": 296
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Prince Harry"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 193
+      },
+      "V75": {
+       "betDistribution": 6565
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "Haymaker"
+     },
+     "driver": {
+      "firstName": "Magnus A",
+      "lastName": "Djuse"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 7215
+      },
+      "V75": {
+       "betDistribution": 45
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Howtoreach W.F."
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 5810
+      },
+      "V75": {
+       "betDistribution": 67
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": false,
+     "horse": {
+      "name": "R.K.Augusta"
+     },
+     "driver": {
+      "firstName": "Linda",
+      "lastName": "Sedström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1865
+      },
+      "V75": {
+       "betDistribution": 222
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "Edwin"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 13232
+      },
+      "V75": {
+       "betDistribution": 20
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Messi Westwood"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 4997
+      },
+      "V75": {
+       "betDistribution": 107
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Global Bodyguard"
+     },
+     "driver": {
+      "firstName": "Dwight",
+      "lastName": "Pieters"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 17164
+      },
+      "V75": {
+       "betDistribution": 31
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": false,
+     "horse": {
+      "name": "Extreme A.F."
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 9153
+      },
+      "V75": {
+       "betDistribution": 45
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Halina S.H."
+     },
+     "driver": {
+      "firstName": "Conrad",
+      "lastName": "Lugauer"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 700
+      },
+      "V75": {
+       "betDistribution": 1030
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": false,
+     "horse": {
+      "name": "Global Flashback"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 5527
+      },
+      "V75": {
+       "betDistribution": 96
+      }
+     }
+    },
+    {
+     "number": 13,
+     "scratched": false,
+     "horse": {
+      "name": "Nash Keeper"
+     },
+     "driver": {
+      "firstName": "Hanna",
+      "lastName": "Lähdekorpi"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1089
+      },
+      "V75": {
+       "betDistribution": 450
+      }
+     }
+    },
+    {
+     "number": 14,
+     "scratched": false,
+     "horse": {
+      "name": "Twelve O'Clock"
+     },
+     "driver": {
+      "firstName": "Tommy",
+      "lastName": "Karlstedt"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1957
+      },
+      "V75": {
+       "betDistribution": 168
+      }
+     }
+    },
+    {
+     "number": 15,
+     "scratched": false,
+     "horse": {
+      "name": "Spirit of Love"
+     },
+     "driver": {
+      "firstName": "Kevin",
+      "lastName": "Oscarsson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 5556
+      },
+      "V75": {
+       "betDistribution": 86
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Legolas Minne - STL Gulddivisionen (Försök 13 i Meeting 7 - Final Solvalla 26/12)",
+   "startTime": "2026-12-05T15:48:29",
+   "scheduledStartTime": "2026-12-05T15:46:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Dancer Brodde"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 967
+      },
+      "V75": {
+       "betDistribution": 989
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Karat River"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 319
+      },
+      "V75": {
+       "betDistribution": 3034
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Joe Dalton"
+     },
+     "driver": {
+      "firstName": "Magnus A",
+      "lastName": "Djuse"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2385
+      },
+      "V75": {
+       "betDistribution": 204
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "Luckisanattitude"
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 14880
+      },
+      "V75": {
+       "betDistribution": 12
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Bourbon Brodde"
+     },
+     "driver": {
+      "firstName": "Julian",
+      "lastName": "Cordeau"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 7963
+      },
+      "V75": {
+       "betDistribution": 20
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": false,
+     "horse": {
+      "name": "Four Guys Dream"
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 8205
+      },
+      "V75": {
+       "betDistribution": 27
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "August Zonett"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1807
+      },
+      "V75": {
+       "betDistribution": 226
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Bicc's Tobee"
+     },
+     "driver": {
+      "firstName": "Dwight",
+      "lastName": "Pieters"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3592
+      },
+      "V75": {
+       "betDistribution": 167
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Baron Tilly"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 418
+      },
+      "V75": {
+       "betDistribution": 1778
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": false,
+     "horse": {
+      "name": "Boscha Diablo"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 295
+      },
+      "V75": {
+       "betDistribution": 3470
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Ture L.A."
+     },
+     "driver": {
+      "firstName": "Tobias J",
+      "lastName": "Gustafsson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3684
+      },
+      "V75": {
+       "betDistribution": 64
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": true,
+     "horse": {
+      "name": "Västerbo Exciting"
+     },
+     "driver": {
+      "firstName": "Åke",
+      "lastName": "Lindblom"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 9
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "STL Stodivisionen (Försök 8 i Meeting 7 - Final Solvalla 26/12)",
+   "startTime": "2026-12-05T16:10:18",
+   "scheduledStartTime": "2026-12-05T16:08:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Frances Will"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 556
+      },
+      "V75": {
+       "betDistribution": 1950
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Älvdans"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 891
+      },
+      "V75": {
+       "betDistribution": 841
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Kinky Simoni"
+     },
+     "driver": {
+      "firstName": "Valentin",
+      "lastName": "Prevost"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 12392
+      },
+      "V75": {
+       "betDistribution": 34
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "Kahbean"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 5738
+      },
+      "V75": {
+       "betDistribution": 85
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Isaia Degato"
+     },
+     "driver": {
+      "firstName": "Dwight",
+      "lastName": "Pieters"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1898
+      },
+      "V75": {
+       "betDistribution": 515
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": true,
+     "horse": {
+      "name": "Lucky Day"
+     },
+     "driver": {
+      "firstName": "Tommy",
+      "lastName": "Karlstedt"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 11
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "Happy Soul"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1213
+      },
+      "V75": {
+       "betDistribution": 423
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Rokka Tiger M.G."
+     },
+     "driver": {
+      "firstName": "Jesper",
+      "lastName": "Rydberg"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 19001
+      },
+      "V75": {
+       "betDistribution": 20
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Good Guessing"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 847
+      },
+      "V75": {
+       "betDistribution": 955
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": false,
+     "horse": {
+      "name": "Do it Dorothy"
+     },
+     "driver": {
+      "firstName": "Tyler",
+      "lastName": "Mifsud"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3208
+      },
+      "V75": {
+       "betDistribution": 231
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Masters DunderBeda"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 425
+      },
+      "V75": {
+       "betDistribution": 2375
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": false,
+     "horse": {
+      "name": "Turfmans Nancy"
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 901
+      },
+      "V75": {
+       "betDistribution": 1165
+      }
+     }
+    },
+    {
+     "number": 13,
+     "scratched": false,
+     "horse": {
+      "name": "Billie Parker"
+     },
+     "driver": {
+      "firstName": "Iivari",
+      "lastName": "Nurminen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3002
+      },
+      "V75": {
+       "betDistribution": 143
+      }
+     }
+    },
+    {
+     "number": 14,
+     "scratched": false,
+     "horse": {
+      "name": "Serena Zon"
+     },
+     "driver": {
+      "firstName": "Joakim",
+      "lastName": "Lövgren"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 965
+      },
+      "V75": {
+       "betDistribution": 480
+      }
+     }
+    },
+    {
+     "number": 15,
+     "scratched": false,
+     "horse": {
+      "name": "Popup Pellini"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1144
+      },
+      "V75": {
+       "betDistribution": 772
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "name": "CLC Fastighetsservice | STL Klass II (Försök 9 i Meeting 7 - Final Solvalla 26/12)",
+   "startTime": "2026-12-05T16:31:27",
+   "scheduledStartTime": "2026-12-05T16:30:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Eugenius Face"
+     },
+     "driver": {
+      "firstName": "Dante",
+      "lastName": "Kolgjini"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 486
+      },
+      "V75": {
+       "betDistribution": 2259
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Five Billion"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 491
+      },
+      "V75": {
+       "betDistribution": 2234
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Mint Julep"
+     },
+     "driver": {
+      "firstName": "Dwight",
+      "lastName": "Pieters"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 7183
+      },
+      "V75": {
+       "betDistribution": 50
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "Mo Salah"
+     },
+     "driver": {
+      "firstName": "André",
+      "lastName": "Eklundh"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3757
+      },
+      "V75": {
+       "betDistribution": 127
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Tactical"
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 281
+      },
+      "V75": {
+       "betDistribution": 2355
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": true,
+     "horse": {
+      "name": "Martin Palema"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 610
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "Global General"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2183
+      },
+      "V75": {
+       "betDistribution": 190
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Assar Wibb"
+     },
+     "driver": {
+      "firstName": "Hans",
+      "lastName": "Crebas"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 4964
+      },
+      "V75": {
+       "betDistribution": 48
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Pauhunri Boko"
+     },
+     "driver": {
+      "firstName": "Simen B",
+      "lastName": "Jessen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 577
+      },
+      "V75": {
+       "betDistribution": 1433
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": false,
+     "horse": {
+      "name": "Capriolo"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Dalborg"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1141
+      },
+      "V75": {
+       "betDistribution": 451
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Helan Går"
+     },
+     "driver": {
+      "firstName": "Per",
+      "lastName": "Linderoth"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2215
+      },
+      "V75": {
+       "betDistribution": 238
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": true,
+     "horse": {
+      "name": "Lancelot"
+     },
+     "driver": {
+      "firstName": "Åke",
+      "lastName": "Lindblom"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 5
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "name": "STL Klass III mot Klass I (Försök 9 i Meeting 7 - Final Solvalla 26/12)",
+   "startTime": "2026-12-05T16:55:12",
+   "scheduledStartTime": "2026-12-05T16:54:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Dr Evil"
+     },
+     "driver": {
+      "firstName": "Per",
+      "lastName": "Linderoth"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 8434
+      },
+      "V75": {
+       "betDistribution": 27
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Västerbo Outsider"
+     },
+     "driver": {
+      "firstName": "André",
+      "lastName": "Eklundh"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 6147
+      },
+      "V75": {
+       "betDistribution": 47
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Daniel Negreanu"
+     },
+     "driver": {
+      "firstName": "Tommy",
+      "lastName": "Karlstedt"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 4481
+      },
+      "V75": {
+       "betDistribution": 62
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "O.M.Lewis"
+     },
+     "driver": {
+      "firstName": "Kevin",
+      "lastName": "Oscarsson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1794
+      },
+      "V75": {
+       "betDistribution": 321
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Headstrong"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 838
+      },
+      "V75": {
+       "betDistribution": 944
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": false,
+     "horse": {
+      "name": "Neil Jung"
+     },
+     "driver": {
+      "firstName": "Jörgen S",
+      "lastName": "Eriksson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 215
+      },
+      "V75": {
+       "betDistribution": 5155
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": true,
+     "horse": {
+      "name": "Bekir H.T.V."
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 2
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "Chippen Dee"
+     },
+     "driver": {
+      "firstName": "Dwight",
+      "lastName": "Pieters"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2692
+      },
+      "V75": {
+       "betDistribution": 211
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": true,
+     "horse": {
+      "name": "D'artagnan Face"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 21
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": true,
+     "horse": {
+      "name": "Superstitious"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 56
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Kung Fu Dot Com"
+     },
+     "driver": {
+      "firstName": "Magnus A",
+      "lastName": "Djuse"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 330
+      },
+      "V75": {
+       "betDistribution": 2502
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": false,
+     "horse": {
+      "name": "Mix the Booze"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2699
+      },
+      "V75": {
+       "betDistribution": 125
+      }
+     }
+    },
+    {
+     "number": 13,
+     "scratched": false,
+     "horse": {
+      "name": "Sefyr Lane"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1073
+      },
+      "V75": {
+       "betDistribution": 494
+      }
+     }
+    },
+    {
+     "number": 14,
+     "scratched": false,
+     "horse": {
+      "name": "Paul McCartney"
+     },
+     "driver": {
+      "firstName": "Wilma",
+      "lastName": "Karlsson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 5416
+      },
+      "V75": {
+       "betDistribution": 34
+      }
+     }
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "name": "Smålandsgran | Spårtrappa - STL Bronsdivisionen mot STL Silverdivisionen (Final Solvalla 26/12)",
+   "startTime": "2026-12-05T17:16:44",
+   "scheduledStartTime": "2026-12-05T17:16:00",
+   "track": {
+    "name": "Åby"
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": false,
+     "horse": {
+      "name": "Heavenly Flavours"
+     },
+     "driver": {
+      "firstName": "Julian",
+      "lastName": "Cordeau"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 10307
+      },
+      "V75": {
+       "betDistribution": 39
+      }
+     }
+    },
+    {
+     "number": 2,
+     "scratched": false,
+     "horse": {
+      "name": "Langli"
+     },
+     "driver": {
+      "firstName": "Dante",
+      "lastName": "Kolgjini"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1061
+      },
+      "V75": {
+       "betDistribution": 995
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": false,
+     "horse": {
+      "name": "Xanthis J.R."
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 629
+      },
+      "V75": {
+       "betDistribution": 1096
+      }
+     }
+    },
+    {
+     "number": 4,
+     "scratched": false,
+     "horse": {
+      "name": "The Bank Account"
+     },
+     "driver": {
+      "firstName": "Hans",
+      "lastName": "Crebas"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 7394
+      },
+      "V75": {
+       "betDistribution": 53
+      }
+     }
+    },
+    {
+     "number": 5,
+     "scratched": false,
+     "horse": {
+      "name": "Funny Money"
+     },
+     "driver": {
+      "firstName": "Magnus A",
+      "lastName": "Djuse"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3980
+      },
+      "V75": {
+       "betDistribution": 129
+      }
+     }
+    },
+    {
+     "number": 6,
+     "scratched": false,
+     "horse": {
+      "name": "Ugalli"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 581
+      },
+      "V75": {
+       "betDistribution": 2111
+      }
+     }
+    },
+    {
+     "number": 7,
+     "scratched": false,
+     "horse": {
+      "name": "Monster Wine"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1590
+      },
+      "V75": {
+       "betDistribution": 307
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": false,
+     "horse": {
+      "name": "De Chambeau"
+     },
+     "driver": {
+      "firstName": "André",
+      "lastName": "Eklundh"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1070
+      },
+      "V75": {
+       "betDistribution": 823
+      }
+     }
+    },
+    {
+     "number": 9,
+     "scratched": false,
+     "horse": {
+      "name": "Facetime Love"
+     },
+     "driver": {
+      "firstName": "Per",
+      "lastName": "Linderoth"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 3942
+      },
+      "V75": {
+       "betDistribution": 98
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": true,
+     "horse": {
+      "name": "Mr Carnation"
+     },
+     "driver": {
+      "firstName": "Christoffer",
+      "lastName": "Eriksson"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 0
+      },
+      "V75": {
+       "betDistribution": 100
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": false,
+     "horse": {
+      "name": "Conrads Åke"
+     },
+     "driver": {
+      "firstName": "Oskar",
+      "lastName": "Florhed"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1992
+      },
+      "V75": {
+       "betDistribution": 362
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": false,
+     "horse": {
+      "name": "Godfather"
+     },
+     "driver": {
+      "firstName": "Iivari",
+      "lastName": "Nurminen"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 359
+      },
+      "V75": {
+       "betDistribution": 2612
+      }
+     }
+    },
+    {
+     "number": 13,
+     "scratched": false,
+     "horse": {
+      "name": "Vinci Nice"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 2094
+      },
+      "V75": {
+       "betDistribution": 322
+      }
+     }
+    },
+    {
+     "number": 14,
+     "scratched": false,
+     "horse": {
+      "name": "Southbeach Volo"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1130
+      },
+      "V75": {
+       "betDistribution": 684
+      }
+     }
+    },
+    {
+     "number": 15,
+     "scratched": false,
+     "horse": {
+      "name": "Hobart"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre"
+     },
+     "pools": {
+      "vinnare": {
+       "odds": 1735
+      },
+      "V75": {
+       "betDistribution": 270
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

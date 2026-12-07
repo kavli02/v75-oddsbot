@@ -10,6 +10,7 @@ från fil eller URL.
 from __future__ import annotations
 
 import json
+import logging
 import random
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -19,6 +20,7 @@ import requests
 from .models import GameSnapshot, Race, Starter
 
 USER_AGENT = "v75-oddsbot/1.0"
+log = logging.getLogger(__name__)
 
 
 def _parse_time(value: str | None) -> datetime | None:
@@ -87,10 +89,51 @@ class ATGSource(OddsSource):
                     streck=dist_raw / 100 if dist_raw is not None else None,
                 ))
             races.append(Race(leg=leg, name=r.get("name", ""),
-                              start_time=_parse_time(r.get("startTime")), starters=starters))
+                              start_time=_parse_time(r.get("startTime")),
+                              track=(r.get("track") or {}).get("name", ""),
+                              number=r.get("number", 0),
+                              scheduled=_parse_time(r.get("scheduledStartTime") or r.get("startTime")),
+                              starters=starters))
         start = races[0].start_time if races else None
         return GameSnapshot(game_id=data["id"], taken_at=datetime.now(timezone.utc),
                             start_time=start, races=races)
+
+
+class ATGUnibetSource(ATGSource):
+    """ATG:s V75-data (streck, poolodds) kompletterad med Unibets fasta odds."""
+
+    def __init__(self, browser_path: str | None = None):
+        super().__init__()
+        from .unibet import UnibetFetcher
+        self.unibet = UnibetFetcher(browser_path)
+
+    def fetch(self, game_id: str) -> GameSnapshot:
+        snap = super().fetch(game_id)
+        add_unibet_prices(snap, self.unibet)
+        return snap
+
+
+def add_unibet_prices(snap: GameSnapshot, fetcher) -> None:
+    from .unibet import event_key, parse_event
+    keys = {r.leg: event_key(r.track, r.number, r.scheduled)
+            for r in snap.races if r.track and r.number and r.scheduled}
+    if not keys:
+        return
+    try:
+        events = fetcher.fetch_events(list(keys.values()))
+    except Exception as e:      # Unibet nere – fortsätt med bara ATG-data
+        log.warning("Kunde inte hämta Unibet-odds: %s", e)
+        return
+    for race in snap.races:
+        ev = events.get(keys.get(race.leg, ""))
+        if not ev:
+            continue
+        prices = parse_event(ev)
+        for s in race.starters:
+            fp = prices.get(s.number)
+            if fp:
+                s.fixed_odds, s.fixed_open = fp.current, fp.open
+    log.info("Unibet-odds hämtade för %d av %d avdelningar.", len(events), len(keys))
 
 
 class JSONSource(OddsSource):
@@ -145,6 +188,10 @@ class MockSource(OddsSource):
         self.scratch = (3, 4, 7)
         # V75-spelarna värderar inte exakt som vinnarspelarna
         self.bias = {k: self.rng.lognormvariate(0, 0.35) for k in self.strength}
+        # Unibets tradare: egen syn på hästarna, och en häst de kapar hårt innan poolen följer
+        self.book = {k: self.rng.lognormvariate(0, 0.1) for k in self.strength}
+        self.book_shock = (2, 2, 4, 3.0)
+        self.fixed_open: dict = {}
 
     def next_game_id(self, product: str = "V75") -> str | None:
         return f"V75_{self.start:%Y-%m-%d}_MOCK"
@@ -173,6 +220,11 @@ class MockSource(OddsSource):
                 p = weights[s.number] / total
                 s.streck = round(100 * weights[s.number] * self.bias[(leg, s.number)] / btotal, 2)
                 s.win_odds = round(max(1.05, 0.85 / p), 2)   # ~15 % poolavdrag
+                t, bl, bn, bf = self.book_shock
+                b = self.book[(leg, s.number)] * (bf if self.tick >= t and (leg, s.number) == (bl, bn) else 1)
+                fixed = round(max(1.05, 0.88 / (p * b)), 2)    # ~12 % marginal
+                s.fixed_open = self.fixed_open.setdefault((leg, s.number), fixed)
+                s.fixed_odds = fixed
             races.append(Race(leg=leg, name=f"Avdelning {leg}",
                               start_time=self.start + timedelta(minutes=30 * (leg - 1)),
                               starters=starters))
@@ -185,6 +237,8 @@ def make_source(cfg: dict) -> OddsSource:
     kind = cfg.get("source", "atg")
     if kind == "atg":
         return ATGSource()
+    if kind == "atg+unibet":
+        return ATGUnibetSource(cfg.get("browser_path"))
     if kind == "json":
         return JSONSource(cfg["json_location"])
     if kind == "mock":

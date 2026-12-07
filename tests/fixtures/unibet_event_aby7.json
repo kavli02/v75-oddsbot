@@ -1,0 +1,422 @@
+{
+ "data": {
+  "viewer": {
+   "event": {
+    "eventKey": "202612051400.H.SWE.aby.7",
+    "advertisedDateTimeUtc": "2026-12-05T14:46:00Z",
+    "status": "Closed",
+    "meeting": {
+     "meetingKey": "202612051200.H.SWE.aby",
+     "name": "Aby",
+     "events": [
+      {
+       "eventKey": "202612051200.H.SWE.aby.1",
+       "sequence": 1,
+       "advertisedDateTimeUtc": "2026-12-05T12:30:00Z"
+      },
+      {
+       "eventKey": "202612051200.H.SWE.aby.2",
+       "sequence": 2,
+       "advertisedDateTimeUtc": "2026-12-05T12:52:00Z"
+      },
+      {
+       "eventKey": "202612051300.H.SWE.aby.3",
+       "sequence": 3,
+       "advertisedDateTimeUtc": "2026-12-05T13:14:00Z"
+      },
+      {
+       "eventKey": "202612051300.H.SWE.aby.4",
+       "sequence": 4,
+       "advertisedDateTimeUtc": "2026-12-05T13:36:00Z"
+      },
+      {
+       "eventKey": "202612051400.H.SWE.aby.5",
+       "sequence": 5,
+       "advertisedDateTimeUtc": "2026-12-05T14:00:00Z"
+      },
+      {
+       "eventKey": "202612051400.H.SWE.aby.6",
+       "sequence": 6,
+       "advertisedDateTimeUtc": "2026-12-05T14:22:00Z"
+      },
+      {
+       "eventKey": "202612051400.H.SWE.aby.7",
+       "sequence": 7,
+       "advertisedDateTimeUtc": "2026-12-05T14:46:00Z"
+      },
+      {
+       "eventKey": "202612051500.H.SWE.aby.8",
+       "sequence": 8,
+       "advertisedDateTimeUtc": "2026-12-05T15:08:00Z"
+      },
+      {
+       "eventKey": "202612051500.H.SWE.aby.9",
+       "sequence": 9,
+       "advertisedDateTimeUtc": "2026-12-05T15:30:00Z"
+      },
+      {
+       "eventKey": "202612051500.H.SWE.aby.10",
+       "sequence": 10,
+       "advertisedDateTimeUtc": "2026-12-05T15:54:00Z"
+      },
+      {
+       "eventKey": "202612051600.H.SWE.aby.11",
+       "sequence": 11,
+       "advertisedDateTimeUtc": "2026-12-05T16:16:00Z"
+      }
+     ]
+    },
+    "competitors": [
+     {
+      "sequence": 1,
+      "name": "Dancer Brodde",
+      "status": "Starter",
+      "jockey": "Victor Rosleff",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 10,
+          "productType": "Current"
+         },
+         {
+          "price": 11,
+          "productType": "Max"
+         },
+         {
+          "price": 9.5,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 2,
+      "name": "Karat River",
+      "status": "Starter",
+      "jockey": "Örjan Kihlström",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 3.125,
+          "productType": "Current"
+         },
+         {
+          "price": 4,
+          "productType": "Max"
+         },
+         {
+          "price": 4,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 3,
+      "name": "Joe Dalton",
+      "status": "Starter",
+      "jockey": "Magnus A Djuse",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 23,
+          "productType": "Current"
+         },
+         {
+          "price": 26,
+          "productType": "Max"
+         },
+         {
+          "price": 26,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 4,
+      "name": "Luckisanattitude",
+      "status": "Starter",
+      "jockey": "Gustav Johansson",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 151,
+          "productType": "Current"
+         },
+         {
+          "price": 151,
+          "productType": "Max"
+         },
+         {
+          "price": 101,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 5,
+      "name": "Bourbon Brodde",
+      "status": "Starter",
+      "jockey": "Julian Cordeau",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 101,
+          "productType": "Current"
+         },
+         {
+          "price": 126,
+          "productType": "Max"
+         },
+         {
+          "price": 101,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 6,
+      "name": "Four Guys Dream",
+      "status": "Starter",
+      "jockey": "Ken Ecce",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 67,
+          "productType": "Current"
+         },
+         {
+          "price": 67,
+          "productType": "Max"
+         },
+         {
+          "price": 51,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 7,
+      "name": "August Zonett",
+      "status": "Starter",
+      "jockey": "Björn Goop",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 21,
+          "productType": "Current"
+         },
+         {
+          "price": 21,
+          "productType": "Max"
+         },
+         {
+          "price": 17,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 8,
+      "name": "Bicc's Tobee",
+      "status": "Starter",
+      "jockey": "Dwight Pieters",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 26,
+          "productType": "Current"
+         },
+         {
+          "price": 29,
+          "productType": "Max"
+         },
+         {
+          "price": 9.5,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 9,
+      "name": "Baron Tilly",
+      "status": "Starter",
+      "jockey": "Carl Johan Jepson",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 4,
+          "productType": "Current"
+         },
+         {
+          "price": 6.5,
+          "productType": "Max"
+         },
+         {
+          "price": 4,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 10,
+      "name": "Boscha Diablo",
+      "status": "Starter",
+      "jockey": "Peter Untersteiner",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 2.875,
+          "productType": "Current"
+         },
+         {
+          "price": 2.875,
+          "productType": "Max"
+         },
+         {
+          "price": 2.75,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 11,
+      "name": "Ture L.a.",
+      "status": "Starter",
+      "jockey": "Tobias J Gustafsson",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 51,
+          "productType": "Current"
+         },
+         {
+          "price": 51,
+          "productType": "Max"
+         },
+         {
+          "price": 29,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     },
+     {
+      "sequence": 12,
+      "name": "Vasterbo Exciting",
+      "status": "Scratched",
+      "jockey": "Åke Lindblom",
+      "prices": [
+       {
+        "betType": "FixedWin",
+        "flucs": [
+         {
+          "price": 0,
+          "productType": "Current"
+         },
+         {
+          "price": 126,
+          "productType": "Max"
+         },
+         {
+          "price": 41,
+          "productType": "Open"
+         }
+        ]
+       },
+       {
+        "betType": "FixedPlace",
+        "flucs": []
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
