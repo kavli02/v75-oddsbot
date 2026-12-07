@@ -53,6 +53,15 @@ Alternativ med cron (varje lördag 08–16:30, var 5:e minut):
 */5 8-16 * * 6  cd /sökväg/v75-oddsbot && python -m v75bot poll
 ```
 
+## Starta automatiskt på Windows
+
+Dubbelklicka på `starta-bot.bat` för att starta boten. Vill du att den startar
+av sig själv när datorn slås på:
+
+1. Högerklicka på `starta-bot.bat` → **Skapa genväg**.
+2. Tryck **Windows + R**, skriv `shell:startup` och tryck Enter.
+3. Flytta genvägen till mappen som öppnas.
+
 ## Så hittas svängningarna
 
 För varje häst jämförs senaste mätningen både mot **första mätningen** och mot
