@@ -74,10 +74,17 @@ class UnibetFetcher:
             browser = p.chromium.launch(executable_path=self.browser_path)
             page = browser.new_page(locale="sv-SE")
             try:
-                for key in keys:
-                    ev = self._load(page, key, PWTimeout)
-                    if ev:
-                        found[key] = ev
+                # Ladda travappen en gång först; annars hinner första loppet inte svara.
+                try:
+                    page.goto(RACING_URL, wait_until="networkidle", timeout=self.timeout_ms * 2)
+                except PWTimeout:
+                    pass
+                for attempt in range(2):            # ett nytt försök för lopp som missades
+                    for key in keys:
+                        if key not in found:
+                            ev = self._load(page, key, PWTimeout)
+                            if ev:
+                                found[key] = ev
                 # Fel nyckel (t.ex. annan timme)? Ta rätt nyckel från loppen vi hittade.
                 missing = [k for k in keys if k not in found]
                 if missing and found:
