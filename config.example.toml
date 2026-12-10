@@ -20,6 +20,8 @@ div_ratio = 1.5        # larma när Unibet och ATG-poolen ger en häst 1,5 gång
 streck_pp = 4.0        # larma när V75-strecket ändrats minst 4 procentenheter
 streck_rel_pct = 50.0  # ... eller minst 50 % relativt (för hästar med minst min_streck %)
 min_streck = 3.0
+min_win_pool = 20000      # kr i loppets vinnarpool innan ATG-oddsen räknas
+min_v75_pool = 10000000   # kr i V75-poolen innan strecken räknas
 max_odds = 40.0        # bry dig inte om rörelser bland hästar över 40 gånger pengarna
 
 [notify]

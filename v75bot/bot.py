@@ -9,7 +9,7 @@ import tomllib
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .analysis import Swing, Thresholds, find_swings, group_lines
+from .analysis import Swing, Thresholds, baseline, find_swings, group_lines
 from .notify import Notifier
 from .report import render
 from .sources import MockSource, OddsSource, make_source
@@ -68,7 +68,7 @@ def process(source: OddsSource, store: Storage, notifier: Notifier, th: Threshol
     snaps = store.snapshots(game_id)
     # Första gången finns inget att jämföra ATG-datan med, men Unibets rörelse
     # sedan öppning och skillnaden mot poolen syns direkt.
-    swings = find_swings(snaps[0], snaps[-2] if len(snaps) > 1 else None, snaps[-1], th)
+    swings = find_swings(baseline(snaps, th), snaps[-2] if len(snaps) > 1 else None, snaps[-1], th)
     new = [s for s in swings if should_alert(store, game_id, s, th)]
     if new:
         lines = group_lines(new)

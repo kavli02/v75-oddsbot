@@ -80,6 +80,12 @@ För varje häst jämförs senaste mätningen både mot **första mätningen** o
   räknas bort, så bara hästar som verkligen avviker larmar.
 * **V75-streck**: larm vid minst `streck_pp` procentenheters ändring, eller
   `streck_rel_pct` % relativ ändring för hästar med minst `min_streck` %.
+* **Små pooler ignoreras.** Tidigt i veckan har vinnarpoolen bara några tusen
+  kronor, så en enda insats kan flytta ett odds från 2 till 20. ATG-odds räknas
+  först när loppets vinnarpool passerat `min_win_pool` kr, och streck när
+  V75-poolen passerat `min_v75_pool` kr. Jämförelser "sedan start" utgår från
+  första mätningen med tillräckligt stora pooler. Odds 99,99 betyder att ingen
+  satsat på hästen än och räknas inte.
 * **Strykningar** larmas direkt.
 * Hästar över `max_odds` ignoreras, eftersom rörelser bland rena skrällar mest är brus.
 * Samma larm skickas inte igen, om inte rörelsen fortsatt minst ett halvt

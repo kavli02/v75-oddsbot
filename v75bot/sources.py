@@ -34,6 +34,11 @@ def _parse_time(value: str | None) -> datetime | None:
     return dt
 
 
+def _kr(ore) -> float | None:
+    """ATG anger omsättning i ören."""
+    return ore / 100 if ore is not None else None
+
+
 class OddsSource:
     def next_game_id(self, product: str = "V75") -> str | None:
         raise NotImplementedError
@@ -85,7 +90,8 @@ class ATGSource(OddsSource):
                     driver=f"{drv.get('firstName', '')} {drv.get('lastName', '')}".strip(),
                     scratched=bool(s.get("scratched")),
                     # ATG anger odds och streck i hundradelar (435 = 4.35, 2340 = 23.40 %)
-                    win_odds=odds_raw / 100 if odds_raw else None,
+                    # 99.99 betyder att ingen satsat på hästen än
+                    win_odds=odds_raw / 100 if odds_raw and odds_raw < 9999 else None,
                     streck=dist_raw / 100 if dist_raw is not None else None,
                 ))
             races.append(Race(leg=leg, name=r.get("name", ""),
@@ -93,10 +99,12 @@ class ATGSource(OddsSource):
                               track=(r.get("track") or {}).get("name", ""),
                               number=r.get("number", 0),
                               scheduled=_parse_time(r.get("scheduledStartTime") or r.get("startTime")),
+                              win_pool=_kr(((r.get("pools") or {}).get("vinnare") or {}).get("turnover")),
                               starters=starters))
         start = races[0].start_time if races else None
         return GameSnapshot(game_id=data["id"], taken_at=datetime.now(timezone.utc),
-                            start_time=start, races=races)
+                            start_time=start, races=races,
+                            pool_turnover=_kr(((data.get("pools") or {}).get(product) or {}).get("turnover")))
 
 
 class ATGUnibetSource(ATGSource):

@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 
-from v75bot.analysis import Thresholds, divergences, find_swings, value_table
+from v75bot.analysis import Thresholds, baseline, divergences, find_swings, value_table
 from v75bot.bot import Notifier, process
 from v75bot.models import GameSnapshot, Race, Starter
 from v75bot.sources import ATGSource, MockSource
@@ -141,3 +141,36 @@ def test_storage_roundtrip_with_fixed_odds():
     store.save(s)
     back = {x.number: x for x in store.snapshots(s.game_id)[0].races[2].starters}
     assert (back[8].fixed_open, back[8].fixed_odds) == (9.5, 26)
+
+
+# --- Små pooler tidigt i veckan ---------------------------------------------
+
+def test_small_pools_give_no_atg_alerts():
+    th = Thresholds()
+    first = snap({1: 1.00, 2: 6.0, 3: 8.0, 4: 12.0}, {1: 60, 2: 20, 3: 10, 4: 10})
+    curr = snap({1: 21.96, 2: 3.0, 3: 8.0, 4: 12.0}, {1: 20, 2: 50, 3: 15, 4: 15})
+    for s in (first, curr):
+        s.pool_turnover = 1_400_000          # 1,4 Mkr i V75-poolen
+        s.races[0].win_pool = 3_052          # 3 052 kr i vinnarpoolen
+    assert find_swings(first, first, curr, th) == []
+    # samma rörelser med riktiga pooler larmar
+    for s in (first, curr):
+        s.pool_turnover, s.races[0].win_pool = 60_000_000, 400_000
+    kinds = {s.kind for s in find_swings(first, first, curr, th)}
+    assert {"odds_total", "streck"} <= kinds
+
+
+def test_baseline_skips_small_pool_snapshots():
+    a, b, c = (snap({1: 2.0, 2: 3.0}) for _ in range(3))
+    a.pool_turnover, b.pool_turnover, c.pool_turnover = 500_000, 12_000_000, 30_000_000
+    assert baseline([a, b, c], Thresholds()) is b
+    assert baseline([a], Thresholds()) is a
+
+
+def test_placeholder_odds_99_99_ignored():
+    data = {"id": "V75_X", "pools": {"V75": {"turnover": 140682600}}, "races": [{
+        "pools": {"vinnare": {"turnover": 305200}},
+        "starts": [{"number": 1, "pools": {"vinnare": {"odds": 9999}}}]}]}
+    s = ATGSource.parse_game(data)
+    assert s.races[0].starters[0].win_odds is None
+    assert s.pool_turnover == 1_406_826 and s.races[0].win_pool == 3_052

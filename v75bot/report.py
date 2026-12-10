@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import html
 
-from .analysis import Thresholds, find_swings, pct, value_table
+from .analysis import Thresholds, baseline, find_swings, pct, value_table
 from .models import GameSnapshot
 
 CSS = """
@@ -39,7 +39,7 @@ def _spark(values: list[float | None]) -> str:
 
 
 def render(snaps: list[GameSnapshot], th: Thresholds) -> str:
-    first, last = snaps[0], snaps[-1]
+    first, last = baseline(snaps, th), snaps[-1]
     prev = snaps[-2] if len(snaps) > 1 else None
     swings = find_swings(first, prev, last, th)
     hot = {(s.leg, s.number) for s in swings}

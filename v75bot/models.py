@@ -25,6 +25,7 @@ class Race:
     track: str = ""                  # bana, t.ex. "Åby"
     number: int = 0                  # loppnummer på banan
     scheduled: datetime | None = None
+    win_pool: float | None = None    # omsättning i vinnarpoolen, kr
     starters: list[Starter] = field(default_factory=list)
 
 
@@ -34,6 +35,7 @@ class GameSnapshot:
     taken_at: datetime
     start_time: datetime | None = None   # första avdelningens start (spelstopp)
     races: list[Race] = field(default_factory=list)
+    pool_turnover: float | None = None   # omsättning i V75-poolen, kr
 
     def starter_map(self) -> dict[tuple[int, int], tuple[Race, Starter]]:
         return {(r.leg, s.number): (r, s) for r in self.races for s in r.starters}

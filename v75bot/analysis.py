@@ -17,6 +17,9 @@ class Thresholds:
     streck_rel_pct: float = 50.0  # relativ streckändring i %, för hästar med minst min_streck
     min_streck: float = 3.0
     max_odds: float = 40.0        # ignorera oddsrörelser bland rena skrällar
+    # Tidigt i veckan är poolerna så små att en enda insats flyttar oddsen kraftigt.
+    min_win_pool: float = 20_000       # kr i loppets vinnarpool innan ATG-oddsen räknas
+    min_v75_pool: float = 10_000_000   # kr i V75-poolen innan strecken räknas
 
     @classmethod
     def from_cfg(cls, cfg: dict) -> "Thresholds":
@@ -102,12 +105,28 @@ def _race_drift(pairs: dict[tuple[int, int], tuple[float, float]]) -> dict[int, 
     return {leg: _median(r) for leg, r in by_leg.items()}
 
 
-def _odds_pairs(a: dict, b: dict, old_field: str, new_field: str | None = None):
+def pool_ok(value: float | None, minimum: float) -> bool:
+    """Okänd omsättning (äldre data, andra källor) räknas som tillräcklig."""
+    return value is None or value >= minimum
+
+
+def baseline(snaps: list[GameSnapshot], th: Thresholds) -> GameSnapshot:
+    """Första snapshot med tillräckligt stor V75-pool; jämförelser 'sedan start' utgår därifrån."""
+    for s in snaps:
+        if pool_ok(s.pool_turnover, th.min_v75_pool):
+            return s
+    return snaps[-1]
+
+
+def _odds_pairs(a: dict, b: dict, old_field: str, new_field: str | None = None,
+                min_pool: float = 0):
     new_field = new_field or old_field
     out = {}
-    for key, (_, bs) in b.items():
-        as_ = a.get(key, (None, None))[1]
+    for key, (b_race, bs) in b.items():
+        a_race, as_ = a.get(key, (None, None))
         if as_ is None or as_.scratched or bs.scratched:
+            continue
+        if not (pool_ok(a_race.win_pool, min_pool) and pool_ok(b_race.win_pool, min_pool)):
             continue
         old, new = getattr(as_, old_field), getattr(bs, new_field)
         if old and new:
@@ -137,11 +156,11 @@ def find_swings(first: GameSnapshot, prev: GameSnapshot | None, curr: GameSnapsh
     swings: list[Swing] = []
 
     # ATG-poolens vinnarodds
-    swings += _odds_swings(_odds_pairs(f_map, c_map, "win_odds"), names,
-                           "odds_total", th.odds_pct, th.max_odds)
+    swings += _odds_swings(_odds_pairs(f_map, c_map, "win_odds", min_pool=th.min_win_pool),
+                           names, "odds_total", th.odds_pct, th.max_odds)
     if prev:
-        swings += _odds_swings(_odds_pairs(p_map, c_map, "win_odds"), names,
-                               "odds_fast", th.fast_odds_pct, th.max_odds)
+        swings += _odds_swings(_odds_pairs(p_map, c_map, "win_odds", min_pool=th.min_win_pool),
+                               names, "odds_fast", th.fast_odds_pct, th.max_odds)
 
     # Unibets fasta odds: sedan Unibet öppnade (syns redan i första snapshot) och senaste rörelsen
     swings += _odds_swings(_odds_pairs(c_map, c_map, "fixed_open", "fixed_odds"), names,
@@ -162,7 +181,9 @@ def find_swings(first: GameSnapshot, prev: GameSnapshot | None, curr: GameSnapsh
                 swings.append(Swing(leg, num, cs.horse, "scratched", None, None, 0, 99))
             continue
         # V75-streck sedan start
-        if fs.streck is not None and cs.streck is not None:
+        if (fs.streck is not None and cs.streck is not None
+                and pool_ok(first.pool_turnover, th.min_v75_pool)
+                and pool_ok(curr.pool_turnover, th.min_v75_pool)):
             pp = cs.streck - fs.streck
             sev = abs(pp) / th.streck_pp
             if max(fs.streck, cs.streck) >= th.min_streck and fs.streck > 0:
@@ -187,6 +208,8 @@ def divergences(snap: GameSnapshot, th: Thresholds) -> list[Swing]:
     avdrag inte påverkar jämförelsen."""
     out = []
     for race in snap.races:
+        if not pool_ok(race.win_pool, th.min_win_pool):
+            continue
         pool, fixed = _shares(race.starters, "win_odds"), _shares(race.starters, "fixed_odds")
         if len(fixed) < 3:
             continue
